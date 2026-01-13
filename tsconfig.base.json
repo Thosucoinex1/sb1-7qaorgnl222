@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "lib": ["ES2022"],
+    "moduleResolution": "bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "baseUrl": ".",
+    "paths": {
+      "@api/*": ["./backend/src/api/*"],
+      "@services/*": ["./backend/src/services/*"],
+      "@utils/*": ["./backend/src/utils/*"],
+      "@types/*": ["./shared/types/*"],
+      "@constants/*": ["./shared/constants/*"],
+      "@components/*": ["./frontend/src/components/*"],
+      "@hooks/*": ["./frontend/src/hooks/*"],
+      "@store/*": ["./frontend/src/store/*"]
+    }
+  }
+}
